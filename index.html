@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" class="crt-on">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justin Gentz — Game Designer &amp; Developer</title>
+  <meta name="description" content="Portfolio of Justin Gentz — game designer specializing in Unity C# programming and 3D environment art & texturing. Games on itch.io, artwork and more." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Chivo:wght@300;400&family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ======= CRT OVERLAYS (scanlines + moving sweep + vignette) ======= -->
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <div class="crt-sweep" aria-hidden="true"></div>
+  <div class="crt-vignette" aria-hidden="true"></div>
+
+  <!-- ======= NAV ======= -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" data-testid="nav-brand-logo" aria-label="Back to top">
+        <svg class="brand-mark" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="2" height="2" fill="#a8713a"/><rect x="11" y="2" width="2" height="2" fill="#a8713a"/><rect x="3" y="4" width="10" height="8" fill="#b07a42"/><rect x="5" y="6" width="2" height="2" fill="#00f5d4"/><rect x="9" y="6" width="2" height="2" fill="#00f5d4"/><rect x="6" y="9" width="4" height="2" fill="#e8c9a0"/><rect x="7" y="10" width="2" height="1" fill="#3a2415"/></svg>
+        <span class="brand-text">JUSTIN<b>GENTZ</b></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-testid="nav-link-about">About</a>
+        <a href="#games" data-testid="nav-link-projects">Games</a>
+        <a href="#art" data-testid="nav-link-art">Art</a>
+        <a href="#quest" data-testid="nav-link-timeline">Quest Log</a>
+        <a href="#devlog" data-testid="nav-link-devlog">Devlog</a>
+        <a href="#contact" data-testid="nav-link-contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="crt-toggle" id="crt-toggle" data-testid="crt-scanline-toggle" title="Toggle CRT scanlines" aria-pressed="true">
+          <span class="crt-dot"></span>CRT
+        </button>
+        <button class="hamburger" id="nav-burger" data-testid="nav-mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" data-testid="nav-mobile-menu">
+    <a href="#about">About</a>
+    <a href="#games">Games</a>
+    <a href="#art">Art</a>
+    <a href="#quest">Quest Log</a>
+    <a href="#devlog">Devlog</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <!-- ======= HERO ======= -->
+    <section class="hero" id="hero" data-testid="hero-section">
+      <div class="hero-gridfloor" aria-hidden="true"></div>
+      <div class="hero-stars" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-status reveal-load" style="--d:.05s"><span class="blink-dot"></span>READY PLAYER ONE — GAME DESIGNER, CLASS OF 2026</p>
+          <h1 class="hero-title" data-testid="hero-name">
+            <span class="line"><span class="line-inner" style="--d:.15s">JUSTIN</span></span>
+            <span class="line accent"><span class="line-inner" style="--d:.3s">GENTZ<span class="cursor-block"></span></span></span>
+          </h1>
+          <p class="hero-sub reveal-load" style="--d:.55s">Game designer specializing in <b>Unity C# programming</b> and <b>3D environment art &amp; texturing</b>. Three years of study, three shipped games, one very pixelated otter.</p>
+          <div class="hero-ctas reveal-load" style="--d:.7s">
+            <a href="#games" class="btn btn-primary" data-testid="hero-cta-itch-button">▶&nbsp;VIEW MY GAMES</a>
+            <a href="#art" class="btn btn-ghost" data-testid="hero-cta-art-button">SEE ARTWORK</a>
+            <a href="#contact" class="btn btn-ghost" data-testid="hero-cta-contact-button">GET IN TOUCH</a>
+          </div>
+          <div class="hero-stats reveal-load" style="--d:.85s" id="hero-stats">
+            <!-- filled from data.js -->
+          </div>
+        </div>
+        <div class="hero-avatar-wrap reveal-load" style="--d:.5s">
+          <div class="avatar-frame" id="avatar-tilt" data-testid="hero-avatar">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <img src="assets/img/avatar.jpg" class="js-avatar" alt="Pixel otter avatar of Justin Gentz" />
+            <div class="avatar-tags">
+              <span class="chip chip-cyan">PLAYER 1</span>
+              <span class="chip chip-amber">LVL 3 YRS</span>
+            </div>
+          </div>
+          <div class="px-deco d1" aria-hidden="true"></div>
+          <div class="px-deco d2" aria-hidden="true"></div>
+          <div class="px-deco d3" aria-hidden="true"></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" data-testid="hero-scroll-hint" aria-label="Scroll to about">▼ SCROLL</a>
+    </section>
+
+    <!-- ======= MARQUEE ======= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track"><!-- filled from data.js --></div>
+    </div>
+
+    <!-- ======= ABOUT / CHARACTER SHEET ======= -->
+    <section class="section" id="about" data-testid="about-section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">SAVE FILE 01</p>
+          <h2>CHARACTER SHEET</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p class="about-lede" id="about-lede"></p>
+            <p class="about-body" id="about-body"></p>
+            <div class="edu-list" id="edu-list"><!-- filled from data.js --></div>
+          </div>
+          <aside class="sheet-card tilt reveal" data-testid="character-sheet-card">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <div class="sheet-head">
+              <img src="assets/img/avatar.jpg" alt="" class="sheet-avatar js-avatar" />
+              <div>
+                <h3 class="sheet-name" id="sheet-name"></h3>
+                <p class="sheet-class" id="sheet-class"></p>
+              </div>
+              <span class="chip chip-cyan sheet-lvl" id="sheet-level"></span>
+            </div>
+            <div class="sheet-row"><span class="sheet-key">GUILD</span><span class="sheet-val" id="sheet-guild"></span></div>
+            <div class="sheet-row"><span class="sheet-key">SPEC</span><span class="sheet-val" id="sheet-spec"></span></div>
+            <div class="sheet-row"><span class="sheet-key">BASE</span><span class="sheet-val" id="sheet-base"></span></div>
+            <div class="xp-list" id="xp-list"><!-- XP bars filled from data.js --></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= GAMES ======= -->
+    <section class="section" id="games" data-testid="games-section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">SAVE FILE 02</p>
+          <h2>GAME VAULT</h2>
+          <p class="sec-sub">Every quest shipped to my <a href="#" class="link" id="games-itch-link" target="_blank" rel="noopener">itch.io</a> page. Click a card to play.</p>
+        </header>
+        <div class="games-grid" id="games-grid" data-testid="games-grid"><!-- filled from data.js --></div>
+      </div>
+    </section>
+
+    <!-- ======= ART ======= -->
+    <section class="section" id="art" data-testid="art-section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">SAVE FILE 03</p>
+          <h2>ART GALLERY</h2>
+          <p class="sec-sub">2D artwork and illustration — click any piece to inspect it up close.</p>
+        </header>
+        <div class="art-grid" id="art-grid" data-testid="art-grid"><!-- filled from data.js --></div>
+      </div>
+    </section>
+
+    <!-- ======= QUEST LOG / TIMELINE + ACHIEVEMENTS ======= -->
+    <section class="section" id="quest" data-testid="quest-section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">SAVE FILE 04</p>
+          <h2>QUEST LOG</h2>
+          <p class="sec-sub">Three years of side quests, main quests and one degree-sized final boss.</p>
+        </header>
+        <div class="timeline" id="timeline"><!-- filled from data.js --></div>
+        <h3 class="ach-title reveal">ACHIEVEMENTS UNLOCKED</h3>
+        <div class="ach-grid" id="ach-grid" data-testid="achievements-grid"><!-- filled from data.js --></div>
+      </div>
+    </section>
+
+    <!-- ======= DEVLOG / PATCH NOTES ======= -->
+    <section class="section" id="devlog" data-testid="devlog-section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">SAVE FILE 05</p>
+          <h2>PATCH NOTES</h2>
+          <p class="sec-sub">A live devlog — every release, jam and milestone patched in as my career loads.</p>
+        </header>
+        <div class="devlog-list" id="devlog-list" data-testid="devlog-list"><!-- filled from data.js --></div>
+      </div>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section class="section" id="contact" data-testid="contact-section">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">FINAL SAVE</p>
+          <h2>START CO-OP MODE</h2>
+          <p class="sec-sub">Looking for internships, junior roles and collaborations. My inbox is always the nearest checkpoint.</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-card tilt reveal" data-testid="contact-email-card">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <p class="contact-label">EMAIL ME</p>
+            <a class="contact-big" id="contact-email-link" href="mailto:" data-testid="contact-email-link"></a>
+            <div class="contact-actions">
+              <button class="btn btn-primary" id="copy-email" data-testid="contact-copy-email-button">⧉ COPY EMAIL</button>
+              <a class="btn btn-ghost" id="contact-cv-link" href="#" target="_blank" rel="noopener" data-testid="contact-cv-button">↓ DOWNLOAD CV</a>
+            </div>
+          </div>
+          <div class="socials" id="socials"><!-- filled from data.js --></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="footer-year"></span> <span id="footer-name"></span> — handcrafted pixels, no engine required.</p>
+    <a href="#hero" class="to-top" data-testid="footer-back-to-top">▲ BACK TO TOP</a>
+  </footer>
+
+  <!-- ======= LIGHTBOX ======= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer" data-testid="art-lightbox-overlay">
+    <button class="lb-close" id="lb-close" data-testid="art-lightbox-close-button" aria-label="Close">×</button>
+    <button class="lb-prev" id="lb-prev" data-testid="art-lightbox-prev-button" aria-label="Previous artwork">◀</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption class="lb-caption">
+        <span class="lb-title" id="lb-title"></span>
+        <span class="lb-meta" id="lb-meta"></span>
+        <span class="lb-desc" id="lb-desc"></span>
+        <span class="lb-count" id="lb-count"></span>
+      </figcaption>
+    </figure>
+    <button class="lb-next" id="lb-next" data-testid="art-lightbox-next-button" aria-label="Next artwork">▶</button>
+  </div>
+
+  <!-- ======= TOAST ======= -->
+  <div class="toast" id="toast" role="status" data-testid="toast-notification"></div>
+
+  <noscript>
+    <div style="padding:100px 20px;text-align:center;font-family:sans-serif;color:#f8fafc;background:#07090e">
+      Justin Gentz — Game Designer (Unity C# · 3D Environment Art). This portfolio needs JavaScript enabled. Reach me at otterart963@gmail.com
+    </div>
+  </noscript>
+
+  <!-- ======= EDIT-ME CONTENT CONFIG (all text/images/links live here) ======= -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/vendor/lenis.min.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
