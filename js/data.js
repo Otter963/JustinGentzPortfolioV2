@@ -19,7 +19,7 @@ const SITE = {
   firstName: "Justin",
   lastName: "Gentz",
   role: "Game Designer",
-  avatar: "assets/img/avatar.jpg", // ★ YOUR PICTURE — drop a file in assets/img/ and point to it here
+  avatar: "assets/art/OtterFursonaDrawingPFP.jpg", // ★ YOUR PICTURE — drop a file in assets/img/ and point to it here
   tagline:
     "I am a game designer specializing in Unity C# programming and 3D environment art and texturing, and I am completing my Bachelor's Degree in Game Design and Production at SAE Institute in Johannesburg, South Africa.",
   bio: "Over three years at SAE I have shipped three games to itch.io — from my first Unity script to my first full 3D project — alongside a growing 2D art portfolio of fanart and illustration. I love the moment a rough grey-box level becomes a place someone wants to stay in.",
