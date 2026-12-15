@@ -21,8 +21,8 @@ const SITE = {
   role: "Game Designer",
   avatar: "assets/img/OtterFursonaDrawingPFP.jpg", // ★ YOUR PICTURE — drop a file in assets/img/ and point to it here
   tagline:
-    "I am a game designer specializing in Unity C# programming and 3D environment art and texturing, and I am completing my Bachelor's Degree in Game Design and Production at SAE Institute in Johannesburg, South Africa.",
-  bio: "Over three years at SAE I have shipped three games to itch.io — from my first Unity script to my first full 3D project — alongside a growing 2D art portfolio of fanart and illustration. I love the moment a rough grey-box level becomes a place someone wants to stay in.",
+    "I am a game designer specializing in Unity C# programming and 3D environment art and texturing, and I have completed my Bachelor's Degree in Game Design and Production at SAE Institute(currently pending) in Johannesburg, South Africa.",
+  bio: "In my three years at SAE I have shipped three games onto itch.io; my first being my first exposure to programming to my first full 3D project; I have a growing 2D art portfolio of fanart and illustration. Making fictional worlds feel alive is something I take joy in.",
   email: "otterart963@gmail.com",
   phone: "079 893 6412",
   cvLink: "CVFile/WIL%20Practice%20CV.pdf", // relative path — works on GitHub Pages and in preview
@@ -30,7 +30,7 @@ const SITE = {
   stats: [
     { value: "3", label: "Years at SAE Institute" },
     { value: "3", label: "Games shipped on itch.io" },
-    { value: "3", label: "Featured artworks" },
+    { value: "6", label: "Featured artworks" },
     { value: "∞", label: "Pixels placed" },
   ],
   // Big scrolling marquee — your specialities
@@ -70,13 +70,13 @@ const PROJECTS = [
     latest: true, // shows the amber ★ LATEST badge instead of a game number
   },
   {
-    id: "pacmoon",
-    title: "Pacmoon",
-    tagline: "Pac-Man... but he has a gun",
-    description: "My very first game made in Unity while practicing scripting. A maze arcade game with one very big upgrade to the classic formula.",
-    tags: ["Unity", "C#", "Arcade"],
-    thumb: "assets/img/game_puzzle.jpg", // sample image — replace with your own screenshot
-    link: "https://otter963.itch.io/pacmoon",
+    id: "dilemmas",
+    title: "Dilemmas",
+    tagline: "Choices inspired by The Stanley Parable",
+    description: "My first 3D game. A short narrative experience about solving dilemmas, with a narrator who definitely has opinions about your choices.",
+    tags: ["3D", "Narrative", "Unity"],
+    thumb: "assets/img/DilemmasMainImage.png", // sample image — replace with your own screenshot
+    link: "https://otter963.itch.io/dilemmas",
   },
   {
     id: "hidden-catch",
@@ -84,17 +84,17 @@ const PROJECTS = [
     tagline: "Collect books to uncover the story",
     description: "My first attempt at making a proper 2D game — a collection-driven narrative where the books you find piece the story together.",
     tags: ["2D", "Narrative", "Collection"],
-    thumb: "assets/img/game_rpg.jpg", // sample image — replace with your own screenshot
+    thumb: "assets/img/HiddenCatchMainImage.png", // sample image — replace with your own screenshot
     link: "https://otter963.itch.io/hidden-catch",
   },
   {
-    id: "dilemmas",
-    title: "Dilemmas",
-    tagline: "Choices inspired by The Stanley Parable",
-    description: "My first 3D game. A short narrative experience about solving dilemmas, with a narrator who definitely has opinions about your choices.",
-    tags: ["3D", "Narrative", "Unity"],
-    thumb: "assets/img/game_platformer.jpg", // sample image — replace with your own screenshot
-    link: "https://otter963.itch.io/dilemmas",
+    id: "pacmoon",
+    title: "Pacmoon",
+    tagline: "Pac-Man... but he has a gun",
+    description: "My very first game made in Unity while practicing scripting. A maze arcade game with one very big upgrade to the classic formula.",
+    tags: ["Unity", "C#", "Arcade"],
+    thumb: "assets/img/PacmoonMainImage.png", // sample image — replace with your own screenshot
+    link: "https://otter963.itch.io/pacmoon",
   },
 ];
 
@@ -106,45 +106,45 @@ const ARTWORK = [
   {
     title: "Fade — Valorant Fanart",
     medium: "Digital Painting · Year 1",
-    desc: "Fan art of Fade from Valorant, painted during my first year of my bachelor's degree.",
+    desc: "I did some fanart of Fade from Valorant experimenting with blending.",
     src: "assets/art/art_fade_valorant.jpg",
     tall: false,
   },
   {
     title: "Tokyo Ghoul — Watercolour",
     medium: "Watercolour & Digital · Year 1",
-    desc: "A Tokyo Ghoul fan art piece finished with watercolour texturing, from my first year.",
+    desc: "I really wanted to experiment with watercolouring, and Sui Ishida had a style I really wanted to try and study with his series Tokyo Ghoul.",
     src: "assets/art/art_tokyo_ghoul.jpg",
     tall: true,
   },
   {
     title: "Piccadilly — Persona 5 Style",
     medium: "Digital Illustration",
-    desc: "I wanted to make something Persona 5 related, and London's Piccadilly Circus came to mind. More on my ArtStation.",
+    desc: "I wanted to do something with Persona 5 and since I had been to the UK recently at the time, thought why not make it Persona 5 style.",
     src: "assets/art/art_piccadilly_persona.jpg",
     tall: false,
     link: "https://www.artstation.com/otterart963",
   },
   // ▼▼ PLACEHOLDERS — replace these three with your own artwork files ▼▼
   {
-    title: "Dusk Valley",
-    medium: "PLACEHOLDER — Replace me",
-    desc: "This is a sample image. Swap it for your own piece: drop a file into assets/art/ and update the path here.",
-    src: "assets/img/art_landscape.jpg",
+    title: "Persona 3 Reload - Fanart",
+    medium: "Digital Illustration",
+    desc: "I was really into playing Persona 3 Reload at the time and wanted to make fanart of it.",
+    src: "assets/img/Persona3ReloadMCIllustration01.png",
     tall: true,
   },
   {
-    title: "Night Lighthouse",
-    medium: "PLACEHOLDER — Replace me",
-    desc: "Sample image — replace with your own artwork.",
-    src: "assets/img/art_seascape.jpg",
+    title: "Mark from Invincible",
+    medium: "Digital Illustration",
+    desc: "Since Invincible was airing at the time, I wanted to make fanart of him.",
+    src: "assets/img/MarkInvinciblePunch.png",
     tall: false,
   },
   {
-    title: "Cozy Dev Room",
-    medium: "PLACEHOLDER — Replace me",
-    desc: "Sample image — replace with your own artwork.",
-    src: "assets/img/art_isometric.jpg",
+    title: "Reader(OC) Wallpaper",
+    medium: "Digital Illustration",
+    desc: "I had an OC, Reader, from one of my games and wanted to make a wallpaper of her.",
+    src: "assets/img/Reader(OC)MikuWallpaper.jpg",
     tall: false,
   },
 ];
@@ -155,14 +155,14 @@ const TIMELINE = [
   {
     year: "2021",
     title: "Press Start — Benoni High School",
-    desc: "Started at Benoni High School, finished matric in 2023, and spent every free hour drawing and modding games instead of sleeping.",
+    desc: "Started at Benoni High School, finished matric in 2023, and spent every free hour trying to figure out my life playing games and ended up in game design",
     badge: "QUEST COMPLETE",
     done: true,
   },
   {
     year: "2024",
     title: "New Game+ — SAE Institute, Johannesburg",
-    desc: "Enrolled in the Bachelor of Arts in Game Design and Production at SAE Institute Johannesburg (Rosebank). First Unity scripts followed quickly.",
+    desc: "Enrolled in Bachelor of Arts in Game Design and Production at SAE Institute Johannesburg (Rosebank). First Unity programs followed quickly.",
     badge: "NEW QUESTLINE",
     done: true,
   },
@@ -176,7 +176,7 @@ const TIMELINE = [
   {
     year: "2026",
     title: "Final Boss — Graduation",
-    desc: "Completing my Bachelor's Degree in Game Design and Production and looking for junior roles, internships and collaborations in the games industry.",
+    desc: "Finished my Bachelor's Degree and studies and am currently awaiting the actual degree itself while job searching with my portfolio.",
     badge: "IN PROGRESS...",
     done: false,
   },
