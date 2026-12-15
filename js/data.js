@@ -130,25 +130,22 @@ const ARTWORK = [
     title: "Persona 3 Reload - Fanart",
     medium: "Digital Illustration",
     desc: "I was really into playing Persona 3 Reload at the time and wanted to make fanart of it.",
-    src: "assets/art/Persona3ReloadMCIllustration01.png",
+    src: "assets/img/Persona3ReloadMCIllustration01.png",
     tall: true,
-    link : 
   },
   {
     title: "Mark from Invincible",
     medium: "Digital Illustration",
     desc: "Since Invincible was airing at the time, I wanted to make fanart of him.",
-    src: "assets/art/MarkInvinciblePunch.png",
+    src: "assets/img/MarkInvinicblePunch.png",
     tall: false,
-    link : 
   },
   {
     title: "Reader(OC) Wallpaper",
     medium: "Digital Illustration",
     desc: "I had an OC, Reader, from one of my games and wanted to make a wallpaper of her.",
-    src: "assets/art/Reader(OC)MikuWallpaper.jpg",
+    src: "assets/img/Reader(OC)MikuWallpaper.jpg",
     tall: false,
-    link : 
   },
 ];
 
