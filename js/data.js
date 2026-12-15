@@ -132,6 +132,7 @@ const ARTWORK = [
     desc: "I was really into playing Persona 3 Reload at the time and wanted to make fanart of it.",
     src: "assets/art/Persona3ReloadMCIllustration01.png",
     tall: true,
+    link : 
   },
   {
     title: "Mark from Invincible",
@@ -139,6 +140,7 @@ const ARTWORK = [
     desc: "Since Invincible was airing at the time, I wanted to make fanart of him.",
     src: "assets/art/MarkInvinciblePunch.png",
     tall: false,
+    link : 
   },
   {
     title: "Reader(OC) Wallpaper",
@@ -146,6 +148,7 @@ const ARTWORK = [
     desc: "I had an OC, Reader, from one of my games and wanted to make a wallpaper of her.",
     src: "assets/art/Reader(OC)MikuWallpaper.jpg",
     tall: false,
+    link : 
   },
 ];
 
